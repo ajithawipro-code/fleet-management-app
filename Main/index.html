@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <h1>Welcome to login page</h1>
+    <input type="email" id="email" placeholder="Enter email">
+    <input type="password" id="password" placeholder="Enter password">
+    <button id="btn">Login</button>
+    
+</body>
+<script>
+    let login_btn=document.getElementById("btn");
+    login_btn.addEventListener('click',()=>{
+        let email_id=document.getElementById("email").value;
+        let password_input=document.getElementById("password").value;
+        if(email_id!=null && password_input!=null)
+    {
+        if(email_id=="admin@gmail.com" && password_input=="admin@1234")
+     {
+        alert("Login Success");
+        window.location.href="admin.html";
+    }
+    else
+    {
+        alert("Wrong email or password");
+    }
+    }
+    
+    });
+</script>
+</html>
