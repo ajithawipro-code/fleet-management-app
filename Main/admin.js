@@ -39,10 +39,7 @@ function displayVehicles(list=vehicles){
                                <p><b>Category:${list[i].Category}</b></p>
                                <p><b>DriverName:${list[i].DriverName}</b></p>
                                <p><b>Availability:${list[i].Availability}</b></p>`
-               container.appendChild(cardElement);
-
-
-   
+               container.appendChild(cardElement);   
    
                  
     let deletebtn=document.createElement("button");
@@ -50,9 +47,7 @@ function displayVehicles(list=vehicles){
     cardElement.appendChild(deletebtn);
     deletebtn.addEventListener('click',()=>{
         vehicles.splice(vehicles.indexOf(list[i],1));
-        displayVehicles();
-
-   
+        displayVehicles();   
    
 
 
