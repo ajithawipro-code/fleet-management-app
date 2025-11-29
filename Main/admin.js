@@ -41,6 +41,10 @@ function displayVehicles(list=vehicles){
                                <p><b>Availability:${list[i].Availability}</b></p>`
                container.appendChild(cardElement);   
    
+
+                  let update=document.createElement("button");
+    update.textContent="UpdateDriver";
+    cardElement.appendChild(update);
                  
     let deletebtn=document.createElement("button");
     deletebtn.textContent="Delete";
